@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Form</title>
+</head>
+<body>
+
+    <h2>Contact Us</h2>
+    
+    <!-- The action attribute is where form data is sent; method="POST" secures the data -->
+    <form action="/submit-form-endpoint" method="POST">
+        
+        <!-- Text Input -->
+        <div>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="userName" placeholder="John Doe" required>
+        </div>
+        
+        <br>
+
+        <!-- Email Input -->
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="userEmail" placeholder="name@example.com" required>
+        </div>
+
+        <br>
+
+        <!-- Dropdown Select Menu -->
+        <div>
+            <label for="subject">Topic:</label>
+            <select id="subject" name="formSubject">
+                <option value="general">General Inquiry</option>
+                <option value="support">Technical Support</option>
+                <option value="feedback">Feedback</option>
+            </select>
+        </div>
+
+        <br>
+
+        <!-- Multi-line Text Area -->
+        <div>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="userMessage" rows="4" cols="30" placeholder="Type your message here..."></textarea>
+        </div>
+
+        <br>
+
+        <!-- Submit Button -->
+        <div>
+            <button type="submit">Submit Form</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

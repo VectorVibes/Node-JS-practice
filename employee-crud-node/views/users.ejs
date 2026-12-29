@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Users</title>
+</head>
+
+<body>
+    <h2> Employee</h2>
+
+    <% users.forEach(user=> { %>
+
+        <h2>
+            <%=users.name%>
+        </h2>
+        <p>
+            <%=users.email%>
+        </p>
+        <p>
+            <%=users.city%>
+        </p>
+         <p>
+            <%=users.age%>
+        </p>
+
+        <a href="/user/delete?id=<%= user._id%>">Delete</a>
+        <a href= "/user/edit?id=<%= user._id%>">Edit</a>
+        <% })%>
+</body>
+
+</html>
